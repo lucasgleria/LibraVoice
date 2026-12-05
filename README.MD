@@ -174,3 +174,7 @@ Distribuído sob licença MIT. Veja [LICENSE](LICENSE) para mais informações.
 - [Artigo do Projeto](imagens/artigo/artigo.pdf)  
 
 > Projeto acadêmico desenvolvido como trabalho de extensão da [Estácio](https://estacio.br/)
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
